@@ -1,0 +1,2 @@
+appointment_id,patient_id,doctor_id,date,time,emergency,status
+301,201,102,2026-11-30,11:00,No,Accepted

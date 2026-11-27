@@ -1,0 +1,2 @@
+record_id,appointment_id,patient_id,doctor_id,diagnosis,prescription
+401,301,201,102,Do Execesis every day without skip,Tables

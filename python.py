@@ -1,7 +1,12 @@
-def fact(n):
-    if n == 5:
-        return 5
-    else:
-        return n * fact(n + 1)
+def print_formatted(number):
+    width = len(bin(number)[2:])
 
-print(fact(1))
+    for i in range(1, number + 1):
+        print(str(i).rjust(width),
+              oct(i)[2:].rjust(width),
+              hex(i)[2:].upper().rjust(width),
+              bin(i)[2:].rjust(width))
+        
+        
+n = int(input())
+print_formatted(n)

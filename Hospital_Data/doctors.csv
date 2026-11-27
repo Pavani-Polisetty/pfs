@@ -1,0 +1,4 @@
+doctor_id,name,specialization,phone,password,availability,fee
+101,Deepika,Neurologist,8019132708,Deepika,9am-1pm,200.0
+102,Sahithi,Orthopedict,9491490897,Sahithi@123,9am-5pm,200.0
+103,Bavitha,Cardiologist,9848490294,Bavitha@123,10am-3pm,200.0

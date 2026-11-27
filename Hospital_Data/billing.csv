@@ -1,0 +1,2 @@
+bill_id,appointment_id,patient_id,consultation_fee,medicine_fee,total,status
+501,301,201,200.0,100.0,300.0,Paid
